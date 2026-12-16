@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le Laboratoire des Fous — Overlay OBS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stage">
+  <header><div class="brand">🧪 LE LABORATOIRE <b>DES FOUS</b></div><div class="live"><i></i> EN DIRECT</div></header>
+  <main>
+    <section class="machine">
+      <div class="label">ÉNERGIE DE LA MACHINE</div>
+      <div class="tube"><div class="liquid" id="liquid"></div><span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span></div>
+      <div class="meter"><strong id="score">0</strong><small> / 100</small></div>
+    </section>
+    <section class="camera">
+      <div class="cam-top">👨‍🔬 PROFESSEUR EN CHEF</div>
+      <div class="cam-placeholder">PLACE TA WEBCAM<br><small>dans OBS, sous cette surcouche</small></div>
+      <div class="cam-bottom">« ATTENTION, ÇA VA EXPLOSER ! »</div>
+    </section>
+    <section class="giftbox">
+      <div class="label">CADEAUX = EXPÉRIENCES</div>
+      <div class="gift">🌹 <span>Rose</span><b>+1 énergie</b></div>
+      <div class="gift">🎁 <span>Cadeau</span><b>Surprise</b></div>
+      <div class="gift">💬 <span>Chat</span><b>Vote</b></div>
+      <div class="next">PROCHAINE EXPÉRIENCE<br><strong id="next">DANS 100 POINTS</strong></div>
+    </section>
+  </main>
+  <footer><span>💥 EXPLOSION</span><span>🤡 TRANSFORMATION</span><span>🕺 DANSE</span><span>🧪 POTION</span><span>👹 BOSS FINAL</span></footer>
+  <div class="toast" id="toast">ALERTE ! LA MACHINE CHAUFFE !</div>
+</div>
+<script src="overlay.js"></script>
+</body></html>
